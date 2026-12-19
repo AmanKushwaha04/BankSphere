@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/raw/
+data/processed/
+data/parquet/
+logs/
+.ipynb_checkpoints/
+.vscode/
+.pytest_cache/
+.DS_Store
+.databricks/
+.databrickscfg

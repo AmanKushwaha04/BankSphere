@@ -1,0 +1,17 @@
+workbook,sheet,excel_rows,excel_columns,year_label_cell
+01_Assets_and_Liabilities.xlsx,ASSETS,1987,43,B7
+01_Assets_and_Liabilities.xlsx,LIABILITIES_Upto2019,1392,35,B7
+01_Assets_and_Liabilities.xlsx,LIABILITIES_2020_Onwards,604,34,B7
+02_Earnings_and_Expenses.xlsx,EARNINGS,1988,15,B8
+02_Earnings_and_Expenses.xlsx,EXPENSES,1988,23,B8
+03_Capital_Adequacy_CRAR.xlsx,STRBI B3,1700,11,B7
+04_Provisions_and_Contingencies.xlsx,Report 1,1988,7,B6
+05_Contingent_Liabilities.xlsx,Report 1,1989,8,B7
+06_Movement_of_NPAs.xlsx,Report 1,1989,10,B7
+07_Appropriation_of_Profit.xlsx,Report 1,1988,14,C6
+08_Sensitive_Sectors.xlsx,Report 1,2009,7,B6
+09_Maturity_Profile.xlsx,Report 1,1989,57,B6
+10_Bank_Group_Ratios.xlsx,Report 1,618,12,C7
+11_Bank_Ratios.xlsx,Report 1,1898,37,B7
+12_Employees.xlsx,Report 1,1984,6,B4
+13_Restructured_Loans.xlsx,Report 1,1967,11,B7
