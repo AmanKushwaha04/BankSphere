@@ -1,0 +1,1176 @@
+[
+  {
+    "table": "assets",
+    "workbook": "01_Assets_and_Liabilities.xlsx",
+    "sheet": "ASSETS",
+    "year_cell": "B7",
+    "first_row": 8,
+    "header_rows": [
+      7
+    ],
+    "columns": {
+      "cash_cr": [
+        "1. Cash in hand"
+      ],
+      "rbi_balance_cr": [
+        "2. Balances with RBI"
+      ],
+      "domestic_bank_balance_cr": [
+        "3. Balances with banks in India"
+      ],
+      "call_money_cr": [
+        "4. Money at call and short notice"
+      ],
+      "foreign_bank_balance_cr": [
+        "5. Balances with banks outside India"
+      ],
+      "investments_cr": [
+        "6. Investments"
+      ],
+      "investments_india_cr": [
+        "6.1. Investments in India"
+      ],
+      "india_government_securities_cr": [
+        "(i) Government securities"
+      ],
+      "india_other_approved_cr": [
+        "(ii) Other approved securities"
+      ],
+      "india_shares_cr": [
+        "(iii) Shares"
+      ],
+      "india_debentures_bonds_cr": [
+        "(iv) Debentures and Bonds"
+      ],
+      "india_subsidiaries_jv_cr": [
+        "(v) Subsidiaries and/or joint ventures"
+      ],
+      "india_other_investments_cr": [
+        "(vi) Others"
+      ],
+      "investments_abroad_cr": [
+        "6.2. Investments outside India"
+      ],
+      "abroad_government_securities_cr": [
+        "(i) Government securities"
+      ],
+      "abroad_subsidiaries_jv_cr": [
+        "(ii) Subsidiaries and/or joint ventures"
+      ],
+      "abroad_other_investments_cr": [
+        "(iii) Others"
+      ],
+      "advances_cr": [
+        "7. Advances"
+      ],
+      "bills_purchased_discounted_cr": [
+        "7A.1. Bills purchased and discounted"
+      ],
+      "cash_credit_overdrafts_cr": [
+        "7A.2. Cash credits, overdrafts & loans"
+      ],
+      "term_loans_cr": [
+        "7A.3. Term loans"
+      ],
+      "secured_tangible_cr": [
+        "7B.1. Secured by tangible assets"
+      ],
+      "guaranteed_cr": [
+        "7B.2. Covered by Bank/Govt. Guarantees"
+      ],
+      "unsecured_cr": [
+        "7B.3. Unsecured"
+      ],
+      "advances_india_cr": [
+        "7C.1. Advances in India"
+      ],
+      "priority_sector_cr": [
+        "(i) Priority sectors"
+      ],
+      "public_sector_cr": [
+        "(ii) Public sectors"
+      ],
+      "banks_cr": [
+        "(iii) Banks"
+      ],
+      "others_india_cr": [
+        "(iv) others"
+      ],
+      "advances_abroad_cr": [
+        "7C.2. Advances outside India"
+      ],
+      "fixed_assets_cr": [
+        "8. Fixed Assets"
+      ],
+      "premises_cr": [
+        "8.1. Premises"
+      ],
+      "construction_cr": [
+        "8.2. Fixed assets under construction"
+      ],
+      "other_fixed_assets_cr": [
+        "8.3. Other Fixed assets"
+      ],
+      "other_assets_cr": [
+        "9. Other Assets"
+      ],
+      "inter_office_net_cr": [
+        "9.1. Inter-office adjustments (net)"
+      ],
+      "accrued_interest_cr": [
+        "9.2. Interest accrued"
+      ],
+      "tax_paid_cr": [
+        "9.3. Tax paid"
+      ],
+      "stationery_stamps_cr": [
+        "9.4. Stationery and Stamps"
+      ],
+      "other_assets_residual_cr": [
+        "9.5. Others"
+      ]
+    }
+  },
+  {
+    "table": "liabilities_to_2019",
+    "workbook": "01_Assets_and_Liabilities.xlsx",
+    "sheet": "LIABILITIES_Upto2019",
+    "year_cell": "B7",
+    "first_row": 8,
+    "header_rows": [
+      7
+    ],
+    "columns": {
+      "capital_cr": [
+        "1. Capital"
+      ],
+      "reserves_surplus_cr": [
+        "2. Reserves and Surplus"
+      ],
+      "statutory_reserves_cr": [
+        "2.1 Statutory Reserves"
+      ],
+      "capital_reserves_cr": [
+        "2.2 Capital Reserves"
+      ],
+      "share_premium_cr": [
+        "2.3 Share Premium"
+      ],
+      "investment_fluctuation_reserves_cr": [
+        "2.4 Investments Fluctuations Reserves"
+      ],
+      "revenue_other_reserves_cr": [
+        "2.5 Revenue and other Reserves"
+      ],
+      "profit_balance_cr": [
+        "2.6 Balance of Profit"
+      ],
+      "deposits_cr": [
+        "3. Deposits"
+      ],
+      "demand_deposits_cr": [
+        "3A.1. Demand deposits"
+      ],
+      "demand_banks_cr": [
+        "(i) From banks"
+      ],
+      "demand_others_cr": [
+        "(ii) From others"
+      ],
+      "savings_deposits_cr": [
+        "3A.2. Savings bank deposits"
+      ],
+      "term_deposits_cr": [
+        "3A.3. Term deposits"
+      ],
+      "term_banks_cr": [
+        "(i) From banks"
+      ],
+      "term_others_cr": [
+        "(ii) From others"
+      ],
+      "domestic_deposits_cr": [
+        "3B.1. Deposits of branches in India"
+      ],
+      "overseas_deposits_cr": [
+        "3B.2. Deposits of branches outside India"
+      ],
+      "borrowings_cr": [
+        "4. Borrowings"
+      ],
+      "domestic_borrowings_cr": [
+        "4.1. Borrowings in India"
+      ],
+      "rbi_borrowings_cr": [
+        "(i) From Reserve Bank of India"
+      ],
+      "bank_borrowings_cr": [
+        "(ii) From other banks"
+      ],
+      "institution_borrowings_cr": [
+        "(iii) From other institutions and agencies"
+      ],
+      "overseas_borrowings_cr": [
+        "4.2. Borrowings outside India"
+      ],
+      "secured_borrowings_cr": [
+        "Secured borrowings included in 4."
+      ],
+      "other_liabilities_provisions_cr": [
+        "5. Other liabilities & provisions"
+      ],
+      "bills_payable_cr": [
+        "5.1. Bills Payable"
+      ],
+      "inter_office_net_cr": [
+        "5.2. Inter-office adjustments"
+      ],
+      "accrued_interest_cr": [
+        "5.3. Interest accrued"
+      ],
+      "subordinated_debt_cr": [
+        "5.4. Subordinate debt"
+      ],
+      "deferred_tax_cr": [
+        "5.5. Deferred Tax Liabilities"
+      ],
+      "other_liabilities_residual_cr": [
+        "5.6. Others (including provisions)"
+      ]
+    }
+  },
+  {
+    "table": "liabilities_from_2020",
+    "workbook": "01_Assets_and_Liabilities.xlsx",
+    "sheet": "LIABILITIES_2020_Onwards",
+    "year_cell": "B7",
+    "first_row": 8,
+    "header_rows": [
+      7
+    ],
+    "columns": {
+      "capital_cr": [
+        "1. Capital"
+      ],
+      "reserves_surplus_cr": [
+        "2. Reserves and Surplus"
+      ],
+      "statutory_reserves_cr": [
+        "2.1 Statutory Reserve"
+      ],
+      "capital_reserves_cr": [
+        "2.2 Capital Reserve"
+      ],
+      "share_premium_cr": [
+        "2.3 Share Premium"
+      ],
+      "revenue_other_reserves_cr": [
+        "2.4 Revenue and other Reserves"
+      ],
+      "profit_balance_cr": [
+        "2.5 Balance of Profit"
+      ],
+      "deposits_cr": [
+        "3. Deposits"
+      ],
+      "demand_deposits_cr": [
+        "3A.1. Demand deposits"
+      ],
+      "demand_banks_cr": [
+        "(i) From banks"
+      ],
+      "demand_others_cr": [
+        "(ii) From others"
+      ],
+      "savings_deposits_cr": [
+        "3A.2. Savings bank deposits"
+      ],
+      "term_deposits_cr": [
+        "3A.3. Term deposits"
+      ],
+      "term_banks_cr": [
+        "(i) From banks"
+      ],
+      "term_others_cr": [
+        "(ii) From others"
+      ],
+      "domestic_deposits_cr": [
+        "3B.1. Deposits of branches in India"
+      ],
+      "overseas_deposits_cr": [
+        "3B.2. Deposits of branches outside India"
+      ],
+      "borrowings_cr": [
+        "4. Borrowings"
+      ],
+      "domestic_borrowings_cr": [
+        "4.1. Borrowings in India"
+      ],
+      "rbi_borrowings_cr": [
+        "(i) From Reserve Bank of India"
+      ],
+      "bank_borrowings_cr": [
+        "(ii) From other banks"
+      ],
+      "institution_borrowings_cr": [
+        "(iii) From other institutions and agencies"
+      ],
+      "overseas_borrowings_cr": [
+        "4.2. Borrowings outside India"
+      ],
+      "secured_borrowings_cr": [
+        "Secured borrowings included in 4."
+      ],
+      "other_liabilities_provisions_cr": [
+        "5. Other liabilities & provisions"
+      ],
+      "bills_payable_cr": [
+        "5.1. Bills Payable"
+      ],
+      "inter_office_net_cr": [
+        "5.2. Inter-office adjustments"
+      ],
+      "accrued_interest_cr": [
+        "5.3. Interest accrued"
+      ],
+      "subordinated_debt_cr": [
+        "5.4.Subordinate debt"
+      ],
+      "deferred_tax_cr": [
+        "5.5. Deferred Tax Liabilities"
+      ],
+      "other_liabilities_residual_cr": [
+        "5.6.Others (including provisions)"
+      ]
+    }
+  },
+  {
+    "table": "earnings",
+    "workbook": "02_Earnings_and_Expenses.xlsx",
+    "sheet": "EARNINGS",
+    "year_cell": "B8",
+    "first_row": 9,
+    "header_rows": [
+      7,
+      8
+    ],
+    "columns": {
+      "interest_advances_cr": [
+        "I.Interest Earned",
+        "a) Interest/Discount earned on advances/bills"
+      ],
+      "interest_investments_cr": [
+        "",
+        "b) Income on investments"
+      ],
+      "interest_balances_cr": [
+        "",
+        "c) Interest on balances with RBI and other inter-bank funds"
+      ],
+      "interest_other_cr": [
+        "",
+        "d) Others"
+      ],
+      "interest_earned_cr": [
+        "",
+        "Total (I)"
+      ],
+      "fees_brokerage_cr": [
+        "II.Other Income",
+        "a) Commission, exchange and brokerage"
+      ],
+      "investment_sales_cr": [
+        "",
+        "b) Net profit (loss) on sale of investments"
+      ],
+      "investment_revaluation_cr": [
+        "",
+        "c) Net profit (loss) on revaluation of investments"
+      ],
+      "property_sales_cr": [
+        "",
+        "d) Net profit (loss) on sale of land and other assets"
+      ],
+      "exchange_transactions_cr": [
+        "",
+        "e) Net profit (loss) on exchange transactions"
+      ],
+      "miscellaneous_cr": [
+        "",
+        "f) Miscellaneous income"
+      ],
+      "other_income_cr": [
+        "",
+        "Total (II)"
+      ]
+    }
+  },
+  {
+    "table": "expenses",
+    "workbook": "02_Earnings_and_Expenses.xlsx",
+    "sheet": "EXPENSES",
+    "year_cell": "B8",
+    "first_row": 9,
+    "header_rows": [
+      7,
+      8
+    ],
+    "columns": {
+      "interest_deposits_cr": [
+        "III.Interest Expended",
+        "a) Interest on deposits"
+      ],
+      "interest_borrowings_cr": [
+        "",
+        "b) Interest on RBI/ Inter - bank borrowings"
+      ],
+      "interest_other_cr": [
+        "",
+        "c) Others"
+      ],
+      "interest_expended_cr": [
+        "",
+        "Total (III)"
+      ],
+      "employee_expenses_cr": [
+        "IV.Operating Expenses",
+        "a) Payments to and provisions for employees"
+      ],
+      "rent_taxes_lighting_cr": [
+        "",
+        "b) Rent, taxes and lighting"
+      ],
+      "printing_stationery_cr": [
+        "",
+        "c) Printing and stationery"
+      ],
+      "advertising_cr": [
+        "",
+        "d) Advertisement and publicity"
+      ],
+      "depreciation_cr": [
+        "",
+        "e) Depreciation on bank's property"
+      ],
+      "directors_fees_cr": [
+        "",
+        "f) Directors' fees, allowances and expenses"
+      ],
+      "auditors_fees_cr": [
+        "",
+        "g) Auditors' fees and expenses"
+      ],
+      "legal_costs_cr": [
+        "",
+        "h) Law charges"
+      ],
+      "communications_cr": [
+        "",
+        "i) Postage, telegrams, telephones, etc"
+      ],
+      "repairs_cr": [
+        "",
+        "j) Repairs and maintenance"
+      ],
+      "insurance_cr": [
+        "",
+        "k) Insurance"
+      ],
+      "other_operating_expenses_cr": [
+        "",
+        "l) Other expenditure"
+      ],
+      "operating_expenses_cr": [
+        "",
+        "Total (IV)"
+      ],
+      "net_interest_income_cr": [
+        "",
+        "V. Net Interest Income (I-III)"
+      ],
+      "provisions_contingencies_cr": [
+        "",
+        "VI. Provisions and Contingencies"
+      ],
+      "operating_profit_cr": [
+        "",
+        "VII. Operating Profit (I+II-III-IV)"
+      ]
+    }
+  },
+  {
+    "table": "capital_adequacy",
+    "workbook": "03_Capital_Adequacy_CRAR.xlsx",
+    "sheet": "STRBI B3",
+    "year_cell": "B7",
+    "first_row": 10,
+    "header_rows": [
+      7,
+      8
+    ],
+    "columns": {
+      "basel1_tier1_pct": [
+        "Basel-I",
+        "Tier-I"
+      ],
+      "basel1_tier2_pct": [
+        "",
+        "Tier-II"
+      ],
+      "basel1_total_pct": [
+        "",
+        "Total"
+      ],
+      "basel2_tier1_pct": [
+        "Basel-II",
+        "Tier-I"
+      ],
+      "basel2_tier2_pct": [
+        "",
+        "Tier-II"
+      ],
+      "basel2_total_pct": [
+        "",
+        "Total"
+      ],
+      "basel3_tier1_pct": [
+        "Basel-III",
+        "Tier-I"
+      ],
+      "basel3_tier2_pct": [
+        "",
+        "Tier-II"
+      ]
+    }
+  },
+  {
+    "table": "provisions",
+    "workbook": "04_Provisions_and_Contingencies.xlsx",
+    "sheet": "Report 1",
+    "year_cell": "B6",
+    "first_row": 9,
+    "header_rows": [
+      6,
+      7
+    ],
+    "columns": {
+      "taxation_cr": [
+        "For the Year ended March 31",
+        "Taxation"
+      ],
+      "npa_cr": [
+        "",
+        "NPA"
+      ],
+      "investments_cr": [
+        "",
+        "Investments"
+      ],
+      "others_cr": [
+        "",
+        "Others"
+      ]
+    }
+  },
+  {
+    "table": "contingent_liabilities",
+    "workbook": "05_Contingent_Liabilities.xlsx",
+    "sheet": "Report 1",
+    "year_cell": "B7",
+    "first_row": 10,
+    "header_rows": [
+      7,
+      8
+    ],
+    "columns": {
+      "forward_exchange_cr": [
+        "Liability on account of outstanding",
+        "forward exchange contracts *"
+      ],
+      "guarantees_domestic_cr": [
+        "Gaurantees given on behalf of constituents",
+        "In India"
+      ],
+      "guarantees_overseas_cr": [
+        "",
+        "Outside India"
+      ],
+      "acceptances_endorsements_cr": [
+        "Acceptances, endorsements",
+        "and other obligations"
+      ],
+      "others_cr": [
+        "",
+        "Others @"
+      ]
+    }
+  },
+  {
+    "table": "npa_movement",
+    "workbook": "06_Movement_of_NPAs.xlsx",
+    "sheet": "Report 1",
+    "year_cell": "B7",
+    "first_row": 10,
+    "header_rows": [
+      7,
+      8
+    ],
+    "columns": {
+      "gross_npa_opening_cr": [
+        "Gross NPAs",
+        "Opening Balance"
+      ],
+      "gross_additions_cr": [
+        "",
+        "Addition during the Year"
+      ],
+      "gross_reductions_cr": [
+        "",
+        "Reduction during the Year"
+      ],
+      "gross_writeoffs_cr": [
+        "",
+        "Write-off during the Year"
+      ],
+      "gross_npa_closing_cr": [
+        "",
+        "Closing Balance"
+      ],
+      "net_npa_opening_cr": [
+        "Net NPAs",
+        "Opening Balance"
+      ],
+      "net_npa_closing_cr": [
+        "",
+        "Closing Balance"
+      ]
+    }
+  },
+  {
+    "table": "profit_allocation",
+    "workbook": "07_Appropriation_of_Profit.xlsx",
+    "sheet": "Report 1",
+    "year_cell": "C6",
+    "first_row": 9,
+    "header_rows": [
+      6,
+      7
+    ],
+    "columns": {
+      "net_profit_cr": [
+        "For the Year ended March 31",
+        "Net Profit"
+      ],
+      "profit_brought_forward_cr": [
+        "",
+        "Profit Brought Forward"
+      ],
+      "available_profit_cr": [
+        "",
+        "Profit Available for Appropriation"
+      ],
+      "statutory_reserves_cr": [
+        "",
+        "Transfer to Statutory Reserves"
+      ],
+      "capital_reserves_cr": [
+        "",
+        "Transfer to Capital Reserves"
+      ],
+      "debenture_redemption_cr": [
+        "",
+        "Transfer to debenture Redemption Reserves"
+      ],
+      "investment_fluctuation_cr": [
+        "",
+        "Transfer to Investments Fluctuation Reserves"
+      ],
+      "other_reserves_cr": [
+        "",
+        "Transfer to Other Reserves"
+      ],
+      "proposed_dividend_cr": [
+        "",
+        "Transfer to Proposed Dividend"
+      ],
+      "dividend_tax_cr": [
+        "",
+        "Transfer to Tax on Dividend"
+      ]
+    }
+  },
+  {
+    "table": "sensitive_sectors",
+    "workbook": "08_Sensitive_Sectors.xlsx",
+    "sheet": "Report 1",
+    "year_cell": "B6",
+    "first_row": 9,
+    "header_rows": [
+      6,
+      7
+    ],
+    "columns": {
+      "capital_market_cr": [
+        "Advances to sensitive sectors as on March 31",
+        "Capital Market Sector"
+      ],
+      "real_estate_cr": [
+        "",
+        "Real Estate Sector"
+      ],
+      "commodities_cr": [
+        "",
+        "Commodities"
+      ],
+      "total_cr": [
+        "",
+        "Total"
+      ]
+    }
+  },
+  {
+    "table": "maturity_profile",
+    "workbook": "09_Maturity_Profile.xlsx",
+    "sheet": "Report 1",
+    "year_cell": "B6",
+    "first_row": 9,
+    "header_rows": [
+      6,
+      7
+    ],
+    "columns": {
+      "deposits_days_1_14_cr": [
+        "Deposits",
+        "a) 1 - 14 days"
+      ],
+      "deposits_days_15_28_cr": [
+        "",
+        "b) 15 - 28 days"
+      ],
+      "deposits_day29_to_3m_cr": [
+        "",
+        "c) 29 days to 3 months"
+      ],
+      "deposits_over_3m_to_6m_cr": [
+        "",
+        "d) Over 3 months to 6 months"
+      ],
+      "deposits_over_6m_to_1y_cr": [
+        "",
+        "e) Over 6 months to 1 year"
+      ],
+      "deposits_over_1y_to_3y_cr": [
+        "",
+        "f) Over 1 year to 3 years"
+      ],
+      "deposits_over_3y_to_5y_cr": [
+        "",
+        "g) Over 3 years to 5 years"
+      ],
+      "deposits_over_5y_cr": [
+        "",
+        "h) Over 5 years"
+      ],
+      "deposits_total_cr": [
+        "",
+        "Total of Deposits"
+      ],
+      "borrowings_days_1_14_cr": [
+        "Borrowings",
+        "a) 1 - 14 days"
+      ],
+      "borrowings_days_15_28_cr": [
+        "",
+        "b) 15 - 28 days"
+      ],
+      "borrowings_day29_to_3m_cr": [
+        "",
+        "c) 29 days to 3 months"
+      ],
+      "borrowings_over_3m_to_6m_cr": [
+        "",
+        "d) Over 3 months to 6 months"
+      ],
+      "borrowings_over_6m_to_1y_cr": [
+        "",
+        "e) Over 6 months to 1 year"
+      ],
+      "borrowings_over_1y_to_3y_cr": [
+        "",
+        "f) Over 1 year to 3 years"
+      ],
+      "borrowings_over_3y_to_5y_cr": [
+        "",
+        "g) Over 3 years to 5 years"
+      ],
+      "borrowings_over_5y_cr": [
+        "",
+        "h) Over 5 years"
+      ],
+      "borrowings_total_cr": [
+        "",
+        "Total Of Borrowings"
+      ],
+      "investments_book_days_1_14_cr": [
+        "Investments (at book value)",
+        "a) 1 - 14 days"
+      ],
+      "investments_book_days_15_28_cr": [
+        "",
+        "b) 15 - 28 days"
+      ],
+      "investments_book_day29_to_3m_cr": [
+        "",
+        "c) 29 days to 3 months"
+      ],
+      "investments_book_over_3m_to_6m_cr": [
+        "",
+        "d) Over 3 months to 6 months"
+      ],
+      "investments_book_over_6m_to_1y_cr": [
+        "",
+        "e) Over 6 months to 1 year"
+      ],
+      "investments_book_over_1y_to_3y_cr": [
+        "",
+        "f) Over 1 year to 3 years"
+      ],
+      "investments_book_over_3y_to_5y_cr": [
+        "",
+        "g) Over 3 years to 5 years"
+      ],
+      "investments_book_over_5y_cr": [
+        "",
+        "h) Over 5 years"
+      ],
+      "investments_book_total_cr": [
+        "",
+        "Total of Investments (at book value)"
+      ],
+      "fx_assets_days_1_14_cr": [
+        "Foreign Currency Assets",
+        "a) 1 - 14 days"
+      ],
+      "fx_assets_days_15_28_cr": [
+        "",
+        "b) 15 - 28 days"
+      ],
+      "fx_assets_day29_to_3m_cr": [
+        "",
+        "c) 29 days to 3 months"
+      ],
+      "fx_assets_over_3m_to_6m_cr": [
+        "",
+        "d) Over 3 months to 6 months"
+      ],
+      "fx_assets_over_6m_to_1y_cr": [
+        "",
+        "e) Over 6 months to 1 year"
+      ],
+      "fx_assets_over_1y_to_3y_cr": [
+        "",
+        "f) Over 1 year to 3 years"
+      ],
+      "fx_assets_over_3y_to_5y_cr": [
+        "",
+        "g) Over 3 years to 5 years"
+      ],
+      "fx_assets_over_5y_cr": [
+        "",
+        "h) Over 5 years"
+      ],
+      "fx_assets_total_cr": [
+        "",
+        "Total of Foreign Currency Assets"
+      ],
+      "fx_liabilities_days_1_14_cr": [
+        "Foreign Currency Liabilities",
+        "a) 1 - 14 days"
+      ],
+      "fx_liabilities_days_15_28_cr": [
+        "",
+        "b) 15 - 28 days"
+      ],
+      "fx_liabilities_day29_to_3m_cr": [
+        "",
+        "c) 29 days to 3 months"
+      ],
+      "fx_liabilities_over_3m_to_6m_cr": [
+        "",
+        "d) Over 3 months to 6 months"
+      ],
+      "fx_liabilities_over_6m_to_1y_cr": [
+        "",
+        "e) Over 6 months to 1 year"
+      ],
+      "fx_liabilities_over_1y_to_3y_cr": [
+        "",
+        "f) Over 1 year to 3 years"
+      ],
+      "fx_liabilities_over_3y_to_5y_cr": [
+        "",
+        "g) Over 3 years to 5 years"
+      ],
+      "fx_liabilities_over_5y_cr": [
+        "",
+        "h) Over 5 years"
+      ],
+      "fx_liabilities_total_cr": [
+        "",
+        "Total of Foreign Currency Liabilities"
+      ],
+      "loans_days_1_14_cr": [
+        "Loans and Advances",
+        "a) 1 - 14 days"
+      ],
+      "loans_days_15_28_cr": [
+        "",
+        "b) 15 - 28 days"
+      ],
+      "loans_day29_to_3m_cr": [
+        "",
+        "c) 29 days to 3 months"
+      ],
+      "loans_over_3m_to_6m_cr": [
+        "",
+        "d) Over 3 months to 6 months"
+      ],
+      "loans_over_6m_to_1y_cr": [
+        "",
+        "e) Over 6 months to 1 year"
+      ],
+      "loans_over_1y_to_3y_cr": [
+        "",
+        "f) Over 1 year to 3 years"
+      ],
+      "loans_over_3y_to_5y_cr": [
+        "",
+        "g) Over 3 years to 5 years"
+      ],
+      "loans_over_5y_cr": [
+        "",
+        "h) Over 5 years"
+      ],
+      "loans_total_cr": [
+        "",
+        "Total of Loans and Advances"
+      ]
+    }
+  },
+  {
+    "table": "group_ratios",
+    "workbook": "10_Bank_Group_Ratios.xlsx",
+    "sheet": "Report 1",
+    "year_cell": "C7",
+    "first_row": 8,
+    "header_rows": [
+      7
+    ],
+    "columns": {
+      "sbi_associates_pct": [
+        "STATE BANK OF INDIA AND ITS ASSOCIATES"
+      ],
+      "nationalised_pct": [
+        "NATIONALISED BANKS"
+      ],
+      "public_sector_pct": [
+        "PUBLIC SECTOR BANKS"
+      ],
+      "private_sector_pct": [
+        "PRIVATE SECTOR BANKS"
+      ],
+      "foreign_pct": [
+        "FOREIGN BANKS"
+      ],
+      "small_finance_pct": [
+        "SMALL FINANCE BANKS"
+      ],
+      "payments_pct": [
+        "PAYMENTS BANKS"
+      ],
+      "all_scheduled_commercial_pct": [
+        "ALL SCHEDULED COMMERICIAL BANKS"
+      ]
+    }
+  },
+  {
+    "table": "bank_ratios",
+    "workbook": "11_Bank_Ratios.xlsx",
+    "sheet": "Report 1",
+    "year_cell": "B7",
+    "first_row": 8,
+    "header_rows": [
+      7
+    ],
+    "columns": {
+      "cash_deposit_ratio_pct": [
+        "1. Cash - Deposit Ratio"
+      ],
+      "credit_deposit_ratio_pct": [
+        "2. Credit - Deposit Ratio"
+      ],
+      "investment_deposit_ratio_pct": [
+        "3. Investment - Deposit Ratio"
+      ],
+      "credit_investment_deposit_pct": [
+        "4. (Credit + Investment) - Deposit Ratio"
+      ],
+      "deposits_liabilities_pct": [
+        "5. Ratio of deposits to total liabilities"
+      ],
+      "casa_share_pct": [
+        "6. Ratio of demand & savings bank deposits to total deposits"
+      ],
+      "priority_share_pct": [
+        "7. Ratio of priority sector advances to total advances"
+      ],
+      "term_loan_share_pct": [
+        "8. Ratio of term loans to total advances"
+      ],
+      "secured_share_pct": [
+        "9. Ratio of secured advances to total advances"
+      ],
+      "nonapproved_investment_share_pct": [
+        "10. Ratio of investments in non-approved securities to total investments"
+      ],
+      "interest_income_assets_pct": [
+        "11. Ratio of interest income to total assets"
+      ],
+      "net_interest_margin_pct": [
+        "12. Ratio of net interest income to total assets (Net Interest Margin)"
+      ],
+      "noninterest_income_assets_pct": [
+        "13. Ratio of non-interest income to total assets"
+      ],
+      "intermediation_cost_assets_pct": [
+        "14. Ratio of intermediation cost to total assets"
+      ],
+      "wages_intermediation_cost_pct": [
+        "15. Ratio of wage bills to intermediation cost"
+      ],
+      "wages_expenses_pct": [
+        "16. Ratio of wage bills to total expense"
+      ],
+      "wages_income_pct": [
+        "17. Ratio of wage bills to total income"
+      ],
+      "burden_assets_pct": [
+        "18. Ratio of burden to total assets"
+      ],
+      "interest_expended_interest_earned_pct": [
+        "19. Ratio of burden to interest income"
+      ],
+      "operating_profit_assets_pct": [
+        "20. Ratio of operating profits to total assets"
+      ],
+      "return_on_assets_pct": [
+        "21. Return on assets"
+      ],
+      "return_on_equity_pct": [
+        "22. Return on equity"
+      ],
+      "cost_of_deposits_pct": [
+        "23. Cost of deposits"
+      ],
+      "cost_of_borrowings_pct": [
+        "24. Cost of borrowings"
+      ],
+      "cost_of_funds_pct": [
+        "25. Cost of funds"
+      ],
+      "return_advances_pct": [
+        "26. Return on advances"
+      ],
+      "return_investments_pct": [
+        "27. Return on investments"
+      ],
+      "return_advances_adjusted_pct": [
+        "28. Return on advances adjusted to cost of funds"
+      ],
+      "return_investments_adjusted_pct": [
+        "29. Return on investments adjusted to cost of funds"
+      ],
+      "business_per_employee_lakh": [
+        "30. Business per employee(in Rupees Lakh)"
+      ],
+      "profit_per_employee_lakh": [
+        "31. Profit per employee (in Rupees Lakh)"
+      ],
+      "capital_adequacy_ratio_pct": [
+        "32. Capital adequacy ratio"
+      ],
+      "tier1_ratio_pct": [
+        "33. Capital adequacy ratio - Tier I"
+      ],
+      "tier2_ratio_pct": [
+        "34. Capital adequacy ratio - Tier II"
+      ]
+    }
+  },
+  {
+    "table": "employees",
+    "workbook": "12_Employees.xlsx",
+    "sheet": "Report 1",
+    "year_cell": "B4",
+    "first_row": 5,
+    "header_rows": [
+      4
+    ],
+    "columns": {
+      "officers": [
+        "Officers"
+      ],
+      "clerks": [
+        "Clerks"
+      ],
+      "sub_staff": [
+        "Sub-Staff"
+      ]
+    }
+  },
+  {
+    "table": "restructured_loans",
+    "workbook": "13_Restructured_Loans.xlsx",
+    "sheet": "Report 1",
+    "year_cell": "B7",
+    "first_row": 9,
+    "header_rows": [
+      6,
+      7
+    ],
+    "columns": {
+      "loans_standard_cr": [
+        "Loans Subjected to Restructuring",
+        "Standard Assets during the Year"
+      ],
+      "loans_substandard_cr": [
+        "",
+        "Sub-Standard Assets during the Year"
+      ],
+      "loans_doubtful_cr": [
+        "",
+        "Doubtful Assets during the Year"
+      ],
+      "loans_total_cr": [
+        "",
+        "Total 1 [(1)+(2)+(3)]"
+      ],
+      "corporate_standard_cr": [
+        "Corporate Debt Restructured",
+        "Standard Assets during the Year"
+      ],
+      "corporate_substandard_cr": [
+        "",
+        "Sub-Standard Assets during the Year"
+      ],
+      "corporate_doubtful_cr": [
+        "",
+        "Doubtful Assets during the Year"
+      ],
+      "corporate_total_cr": [
+        "",
+        "Total 2 [(5)+(6)+(7)]"
+      ]
+    }
+  }
+]

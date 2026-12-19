@@ -1,0 +1,138 @@
+table,excel_row,reason,label
+assets,1986,separator_or_note,
+assets,1987,separator_or_note,See Notes on Tables
+liabilities_to_2019,1391,separator_or_note,
+liabilities_to_2019,1392,separator_or_note,See Notes on Tables
+liabilities_from_2020,603,separator_or_note,
+liabilities_from_2020,604,separator_or_note,See Notes on Tables
+earnings,1987,separator_or_note,
+earnings,1988,separator_or_note,See Notes on Tables.
+expenses,1987,separator_or_note,
+expenses,1988,separator_or_note,See Notes on Tables.
+capital_adequacy,22,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,44,group_heading,FOREIGN BANKS
+capital_adequacy,89,group_heading,SMALL FINANCE BANKS
+capital_adequacy,101,group_heading,PAYMENTS BANKS
+capital_adequacy,106,group_heading,PUBLIC SECTOR BANKS
+capital_adequacy,119,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,141,group_heading,FOREIGN BANKS
+capital_adequacy,187,group_heading,SMALL FINANCE BANKS
+capital_adequacy,200,group_heading,PAYMENTS BANKS
+capital_adequacy,205,group_heading,PUBLIC SECTOR BANKS
+capital_adequacy,218,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,240,group_heading,FOREIGN BANKS
+capital_adequacy,285,group_heading,SMALL FINANCE BANKS
+capital_adequacy,298,group_heading,PAYMENTS BANKS
+capital_adequacy,303,group_heading,PUBLIC SECTOR BANKS
+capital_adequacy,316,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,338,group_heading,FOREIGN BANKS
+capital_adequacy,384,group_heading,SMALL FINANCE BANKS
+capital_adequacy,396,group_heading,PAYMENTS BANKS
+capital_adequacy,401,group_heading,PUBLIC SECTOR BANKS
+capital_adequacy,414,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,436,group_heading,FOREIGN BANKS
+capital_adequacy,482,group_heading,SMALL FINANCE BANKS
+capital_adequacy,493,group_heading,PAYMENTS BANKS
+capital_adequacy,496,group_heading,PUBLIC SECTOR BANKS
+capital_adequacy,515,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,538,group_heading,FOREIGN BANKS
+capital_adequacy,585,group_heading,SMALL FINANCE BANKS
+capital_adequacy,596,group_heading,PAYMENTS BANKS
+capital_adequacy,598,group_heading,PUBLIC SECTOR BANKS
+capital_adequacy,619,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,642,group_heading,FOREIGN BANKS
+capital_adequacy,688,group_heading,SMALL FINANCE BANKS
+capital_adequacy,696,group_heading,PUBLIC SECTOR BANKS
+capital_adequacy,718,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,740,group_heading,FOREIGN BANKS
+capital_adequacy,786,group_heading,SMALL FINANCE BANKS
+capital_adequacy,793,group_heading,STATE BANK OF INDIA AND ITS ASSOCIATES
+capital_adequacy,800,group_heading,NATIONALISED BANKS
+capital_adequacy,822,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,844,group_heading,FOREIGN BANKS
+capital_adequacy,889,group_heading,SMALL FINANCE BANKS
+capital_adequacy,892,group_heading,STATE BANK OF INDIA AND ITS ASSOCIATES
+capital_adequacy,899,group_heading,NATIONALISED BANKS
+capital_adequacy,921,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,943,group_heading,FOREIGN BANKS
+capital_adequacy,989,group_heading,STATE BANK OF INDIA AND ITS ASSOCIATES
+capital_adequacy,996,group_heading,NATIONALISED BANKS
+capital_adequacy,1018,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,1039,group_heading,FOREIGN BANKS
+capital_adequacy,1084,group_heading,STATE BANK OF INDIA AND ITS ASSOCIATES
+capital_adequacy,1091,group_heading,NATIONALISED BANKS
+capital_adequacy,1113,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,1134,group_heading,FOREIGN BANKS
+capital_adequacy,1178,group_heading,STATE BANK OF INDIA AND ITS ASSOCIATES
+capital_adequacy,1185,group_heading,NATIONALISED BANKS
+capital_adequacy,1206,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,1227,group_heading,FOREIGN BANKS
+capital_adequacy,1271,group_heading,STATE BANK OF INDIA AND ITS ASSOCIATES
+capital_adequacy,1278,group_heading,NATIONALISED BANKS
+capital_adequacy,1299,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,1320,group_heading,FOREIGN BANKS
+capital_adequacy,1362,group_heading,STATE BANK OF INDIA AND ITS ASSOCIATES
+capital_adequacy,1369,group_heading,NATIONALISED BANKS
+capital_adequacy,1390,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,1412,group_heading,FOREIGN BANKS
+capital_adequacy,1448,group_heading,STATE BANK OF INDIA AND ITS ASSOCIATES
+capital_adequacy,1456,group_heading,NATIONALISED BANKS
+capital_adequacy,1477,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,1500,group_heading,FOREIGN BANKS
+capital_adequacy,1533,group_heading,STATE BANK OF INDIA AND ITS ASSOCIATES
+capital_adequacy,1541,group_heading,NATIONALISED BANKS
+capital_adequacy,1562,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,1585,group_heading,FOREIGN BANKS
+capital_adequacy,1617,group_heading,STATE BANK OF INDIA AND ITS ASSOCIATES
+capital_adequacy,1625,group_heading,NATIONALISED BANKS
+capital_adequacy,1646,group_heading,PRIVATE SECTOR BANKS
+capital_adequacy,1669,group_heading,FOREIGN BANKS
+capital_adequacy,1699,separator_or_note,
+capital_adequacy,1700,separator_or_note,See Notes on Tables.
+provisions,1987,separator_or_note,
+provisions,1988,separator_or_note,See Notes on Tables.
+contingent_liabilities,1988,separator_or_note,
+contingent_liabilities,1989,separator_or_note,* and @ See Notes on Tables.
+npa_movement,1986,separator_or_note,
+npa_movement,1987,separator_or_note,"* : The closing balance of the previous year will not match with the current year's opening balance due to amalgamation of banks and is reported under addition during the year. # : As IDBI Bank Limited has been recategorised as Private sector bank with effect from January 21, 2019, the closing balance of 2018 will not match with opening balance of 2019 for the group Public sector Banks and Private sector Banks."
+npa_movement,1988,separator_or_note,
+npa_movement,1989,separator_or_note,See Notes on Tables
+profit_allocation,1987,separator_or_note,
+profit_allocation,1988,separator_or_note,
+sensitive_sectors,2007,separator_or_note,
+sensitive_sectors,2008,separator_or_note,See Notes on Tables.
+sensitive_sectors,2009,separator_or_note,
+maturity_profile,1987,separator_or_note,
+maturity_profile,1988,separator_or_note,See Notes on Tables.
+maturity_profile,1989,separator_or_note,
+group_ratios,617,separator_or_note,
+group_ratios,618,separator_or_note,
+bank_ratios,100,separator_or_note,2025
+bank_ratios,195,separator_or_note,2024
+bank_ratios,289,separator_or_note,2023
+bank_ratios,383,separator_or_note,2022
+bank_ratios,474,separator_or_note,2021
+bank_ratios,572,separator_or_note,2020
+bank_ratios,667,separator_or_note,2019
+bank_ratios,761,separator_or_note,2018
+bank_ratios,856,separator_or_note,2017
+bank_ratios,950,separator_or_note,2016
+bank_ratios,1042,separator_or_note,2015
+bank_ratios,1133,separator_or_note,2014
+bank_ratios,1223,separator_or_note,2013
+bank_ratios,1311,separator_or_note,2012
+bank_ratios,1393,separator_or_note,2011
+bank_ratios,1475,separator_or_note,2010
+bank_ratios,1556,separator_or_note,2009
+bank_ratios,1636,separator_or_note,2008
+bank_ratios,1719,separator_or_note,2007
+bank_ratios,1805,separator_or_note,2006
+bank_ratios,1894,separator_or_note,2005
+bank_ratios,1895,separator_or_note,
+bank_ratios,1896,separator_or_note,Source :
+bank_ratios,1897,separator_or_note,
+bank_ratios,1898,separator_or_note,See Notes on Tables.
+employees,1983,separator_or_note,
+employees,1984,separator_or_note,See Notes on Tables
+restructured_loans,1966,separator_or_note,
+restructured_loans,1967,separator_or_note,See Notes on Tables.

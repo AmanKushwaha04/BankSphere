@@ -1,0 +1,17 @@
+table,file,sheet,year_cell,first_row,min_year,max_year,rows,banks,group_totals,group_ratios,skipped_after_start,blank,dash,double_dot,zero,duplicate_keys,duplicate_rows
+assets,01_Assets_and_Liabilities.xlsx,ASSETS,B7,8,2005,2025,1978,1866,112,0,2,0,20567,0,5,0,0
+liabilities_to_2019,01_Assets_and_Liabilities.xlsx,LIABILITIES_Upto2019,B7,8,2005,2019,1383,1307,76,0,2,9,10904,0,0,0,0
+liabilities_from_2020,01_Assets_and_Liabilities.xlsx,LIABILITIES_2020_Onwards,B7,8,2020,2025,595,559,36,0,2,0,5083,0,6,0,0
+earnings,02_Earnings_and_Expenses.xlsx,EARNINGS,B8,9,2005,2025,1978,1866,112,0,2,1,2739,0,4,0,0
+expenses,02_Earnings_and_Expenses.xlsx,EXPENSES,B8,9,2005,2025,1978,1866,112,0,2,1,1561,0,2,0,0
+capital_adequacy,03_Capital_Adequacy_CRAR.xlsx,STRBI B3,B7,10,2008,2025,1611,1611,0,0,80,0,0,7678,0,0,0
+provisions,04_Provisions_and_Contingencies.xlsx,Report 1,B6,9,2005,2025,1978,1866,112,0,2,0,1088,0,236,0,0
+contingent_liabilities,05_Contingent_Liabilities.xlsx,Report 1,B7,10,2005,2025,1978,1866,112,0,2,0,2003,0,0,0,0
+npa_movement,06_Movement_of_NPAs.xlsx,Report 1,B7,10,2005,2025,1976,1883,93,0,4,0,4022,0,0,0,0
+profit_allocation,07_Appropriation_of_Profit.xlsx,Report 1,C6,9,2005,2025,1978,1866,112,0,2,9,8070,0,0,0,0
+sensitive_sectors,08_Sensitive_Sectors.xlsx,Report 1,B6,9,2005,2025,1998,1884,114,0,3,2,3307,0,0,0,0
+maturity_profile,09_Maturity_Profile.xlsx,Report 1,B6,9,2005,2025,1978,1866,112,0,3,233,21740,0,0,0,0
+group_ratios,10_Bank_Group_Ratios.xlsx,Report 1,C7,8,2005,2025,609,0,0,609,2,464,801,0,0,0,0
+bank_ratios,11_Bank_Ratios.xlsx,Report 1,B7,8,2005,2025,1866,1866,0,0,25,26,1569,0,3,0,0
+employees,12_Employees.xlsx,Report 1,B4,5,2005,2025,1978,1866,112,0,2,1,1404,0,1,0,0
+restructured_loans,13_Restructured_Loans.xlsx,Report 1,B7,9,2005,2025,1957,1866,91,0,2,0,9154,0,0,0,0
