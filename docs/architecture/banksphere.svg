@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+<title id="title">BankSphere data flow</title>
+<desc id="desc">Local Excel files become Parquet. An upload to a Unity Catalog volume feeds a three-task job that verifies Bronze, Silver and Gold. SQL analysis and the Databricks AI/BI dashboard read Gold directly.</desc>
+<rect width="1200" height="540" rx="18" fill="#102435"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="33" y="46" font-size="30" fill="#f4f9fd" font-weight="700">BankSphere</text>
+<text x="264" y="45" font-size="22" fill="#bed6e6" font-weight="400">From RBI workbooks to bank performance</text>
+<text x="962" y="43" font-size="15" fill="#7bdacb" font-weight="700">FY END   2005–2025</text>
+<rect x="30" y="76" width="325" height="314" rx="12" fill="#19384c"/>
+<text x="50" y="108" font-size="15" fill="#a2c7f4" font-weight="700">01   LOCAL  /  PYTHON</text>
+<text x="50" y="150" font-size="22" fill="#f4f9fd" font-weight="700">13 Excel workbooks</text>
+<text x="50" y="179" font-size="16" fill="#f4f9fd" font-weight="400">Check headers and missing values</text>
+<path d="M56 190 L56 223" stroke="#86adbf" stroke-width="2.5" fill="none"/>
+<path d="M56 223 l-6 -10 h12z" fill="#86adbf"/>
+<text x="50" y="253" font-size="22" fill="#f4f9fd" font-weight="700">16 Parquet files</text>
+<text x="50" y="281" font-size="16" fill="#f4f9fd" font-weight="400">27,819 source observations</text>
+<text x="50" y="319" font-size="17" fill="#9ee3d8" font-weight="700">Reference CSV</text>
+<text x="50" y="344" font-size="16" fill="#f4f9fd" font-weight="400">Cross-check 17 measures</text>
+<text x="50" y="367" font-size="16" fill="#f4f9fd" font-weight="400">across 1,866 bank-year keys</text>
+<path d="M355 230 L392 230" stroke="#86adbf" stroke-width="2.5" fill="none"/>
+<path d="M392 230 l-10 -6 v12z" fill="#86adbf"/>
+<rect x="395" y="76" width="775" height="314" rx="12" fill="#153342"/>
+<text x="416" y="108" font-size="15" fill="#77dbca" font-weight="700">02   DATABRICKS  /  UNITY CATALOG</text>
+<rect x="416" y="127" width="732" height="49" rx="8" fill="#204459"/>
+<text x="430" y="158" font-size="16" fill="#f4f9fd" font-weight="700">Manual upload</text>
+<text x="600" y="158" font-size="16" fill="#d5e5ee" font-weight="400">/Volumes/workspace/banksphere_bronze/rbi_day2</text>
+<path d="M516 176 L516 211" stroke="#86adbf" stroke-width="2.5" fill="none"/>
+<path d="M516 211 l-6 -10 h12z" fill="#86adbf"/>
+<text x="575" y="202" font-size="15" fill="#abccda" font-weight="400">BankSphere_RBI_Pipeline   ·   on demand</text>
+<rect x="416" y="215" width="224" height="152" rx="12" fill="#0f2535"/>
+<rect x="416" y="215" width="224" height="4" rx="2" fill="#ffbf8c"/>
+<text x="432" y="253" font-size="23" fill="#ffbf8c" font-weight="700">Bronze</text>
+<text x="432" y="286" font-size="16" fill="#e8f2fa" font-weight="700">16 Delta tables</text>
+<text x="432" y="314" font-size="16" fill="#e8f2fa" font-weight="400">Keep source rows</text>
+<text x="432" y="342" font-size="16" fill="#e8f2fa" font-weight="400">and load metadata</text>
+<path d="M640 287 L668 287" stroke="#86adbf" stroke-width="2.5" fill="none"/>
+<path d="M668 287 l-10 -6 v12z" fill="#86adbf"/>
+<rect x="670" y="215" width="224" height="152" rx="12" fill="#0f2535"/>
+<rect x="670" y="215" width="224" height="4" rx="2" fill="#d2deeb"/>
+<text x="686" y="253" font-size="23" fill="#d2deeb" font-weight="700">Silver</text>
+<text x="686" y="286" font-size="16" fill="#e8f2fa" font-weight="700">15 Delta tables</text>
+<text x="686" y="314" font-size="16" fill="#e8f2fa" font-weight="400">Unify liabilities</text>
+<text x="686" y="342" font-size="16" fill="#e8f2fa" font-weight="400">and flag join gaps</text>
+<path d="M894 287 L922 287" stroke="#86adbf" stroke-width="2.5" fill="none"/>
+<path d="M922 287 l-10 -6 v12z" fill="#86adbf"/>
+<rect x="924" y="215" width="224" height="152" rx="12" fill="#0f2535"/>
+<rect x="924" y="215" width="224" height="4" rx="2" fill="#ffda7a"/>
+<text x="940" y="253" font-size="23" fill="#ffda7a" font-weight="700">Gold</text>
+<text x="940" y="286" font-size="16" fill="#e8f2fa" font-weight="700">4 tables + 2 views</text>
+<text x="940" y="314" font-size="16" fill="#e8f2fa" font-weight="400">1,866 bank-years</text>
+<text x="940" y="342" font-size="16" fill="#e8f2fa" font-weight="400">21 annual totals</text>
+<path d="M1035 367 L1035 427" stroke="#86adbf" stroke-width="2.5" fill="none"/>
+<path d="M1035 427 l-6 -10 h12z" fill="#86adbf"/>
+<rect x="30" y="428" width="1140" height="86" rx="12" fill="#214459"/>
+<text x="50" y="461" font-size="15" fill="#7be2cf" font-weight="700">03   ANALYSIS</text>
+<text x="50" y="489" font-size="18" fill="#f4f9fd" font-weight="700">Gold data</text>
+<text x="245" y="461" font-size="18" fill="#f4f9fd" font-weight="700">SQL notebook</text>
+<text x="245" y="490" font-size="16" fill="#d1e1eb" font-weight="400">5 business questions</text>
+<text x="524" y="461" font-size="18" fill="#f4f9fd" font-weight="700">AI/BI dashboard</text>
+<text x="524" y="490" font-size="16" fill="#d1e1eb" font-weight="400">4 queries across 3 pages</text>
+<text x="858" y="461" font-size="18" fill="#f4f9fd" font-weight="700">Day 9 checks</text>
+<text x="858" y="490" font-size="16" fill="#d1e1eb" font-weight="400">Read-only run and data audit</text>
+</g></svg>
